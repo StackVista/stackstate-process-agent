@@ -5,7 +5,7 @@ ARG EBPF_SUBFOLDER="x86_64"
 RUN : # No-op command to create an explicit layer - this fixes a weird buildkit/buildx bug on macos arm
 
 # Temporary build stage image
-FROM registry.suse.com/bci/bci-base:15.7@sha256:8cd100ae2ec5ab23d6ec7aa1c0fe2dc30ca852c609406097797c9d298b7decdd AS chroot-builder
+FROM registry.suse.com/bci/bci-base:16.1@sha256:ed8cc22c66f0175f0c341dcac0394a3fe09555f46cfce15e20eb27ec46ee05d4 AS chroot-builder
 # Install system packages using builder image that has zypper
 COPY --from=final / /chroot/
 

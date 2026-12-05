@@ -202,7 +202,7 @@ jobs:
           grep -F '/probe.sh' <<< "${healthcheck}"
 
       - name: Scan image with VEX-aware Trivy and Grype
-        uses: StackVista/image-pipeline/.github/actions/scan-image@79dd6718168651ffc846eed98c3c0cb646eb15a0 # v1.0.1
+        uses: StackVista/image-pipeline/.github/actions/scan-image@692f34a952941ed043fb1145de4933206108c5e1 # v1.0.2
         with:
           image: ${{ env.IMAGE }}:${{ steps.image.outputs.tag }}-${{ matrix.arch }}
           mode: inform
@@ -274,7 +274,7 @@ jobs:
 
       - name: Resolve canonical OCI labels
         id: oci
-        uses: StackVista/image-pipeline/.github/actions/apply-oci-labels@79dd6718168651ffc846eed98c3c0cb646eb15a0 # v1.0.1
+        uses: StackVista/image-pipeline/.github/actions/apply-oci-labels@692f34a952941ed043fb1145de4933206108c5e1 # v1.0.2
         with:
           image-name: stackstate-k8s-process-agent
           tag: ${{ steps.image.outputs.tag }}
@@ -285,7 +285,7 @@ jobs:
           base-name: registry.suse.com/bci/bci-micro:15.7@sha256:dbfc093371c573a6628d896e73b1063b19f2e660f92b306816fd33694175dca4
 
       - name: Build, publish, and sign architecture image
-        uses: StackVista/image-pipeline/.github/actions/push-single-arch@79dd6718168651ffc846eed98c3c0cb646eb15a0 # v1.0.1
+        uses: StackVista/image-pipeline/.github/actions/push-single-arch@692f34a952941ed043fb1145de4933206108c5e1 # v1.0.2
         with:
           image: ${{ env.IMAGE }}
           tag: ${{ steps.image.outputs.tag }}
@@ -325,7 +325,7 @@ jobs:
           echo "tag=${short_sha}" >> "${GITHUB_OUTPUT}"
 
       - name: Merge and sign multi-architecture manifest
-        uses: StackVista/image-pipeline/.github/actions/merge-multiarch@79dd6718168651ffc846eed98c3c0cb646eb15a0 # v1.0.1
+        uses: StackVista/image-pipeline/.github/actions/merge-multiarch@692f34a952941ed043fb1145de4933206108c5e1 # v1.0.2
         with:
           image: ${{ env.IMAGE }}
           tag: ${{ steps.image.outputs.tag }}

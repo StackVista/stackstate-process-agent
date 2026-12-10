@@ -17,7 +17,7 @@ replace (
 	github.com/ianlancetaylor/cgosymbolizer => github.com/ianlancetaylor/cgosymbolizer v0.0.0-20260903193033-d2f22a62e960
 )
 
-replace k8s.io/cri-api => k8s.io/cri-api v0.25.16
+replace k8s.io/cri-api => k8s.io/cri-api v0.37.3
 
 // Internal deps fix copied from datadog-agent-upstream (should be updated on update)
 replace (
@@ -156,10 +156,10 @@ require (
 	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/api v0.35.11
-	k8s.io/apimachinery v0.35.11
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
 	k8s.io/autoscaler/vertical-pod-autoscaler v0.13.0 // indirect
-	k8s.io/client-go v0.35.11
+	k8s.io/client-go v0.37.3
 	k8s.io/kube-openapi v0.0.0-20260821135717-be32def86098 // indirect
 	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
 	sigs.k8s.io/controller-runtime v0.23.3 // indirect
@@ -183,7 +183,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.47.0
 	go.opentelemetry.io/otel/sdk/metric v1.47.0
 	gopkg.in/yaml.v2 v2.4.0
-	k8s.io/kubelet v0.31.14
+	k8s.io/kubelet v0.37.3
 )
 
 require (

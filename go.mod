@@ -43,7 +43,7 @@ require (
 	github.com/DataDog/sketches-go v1.4.6
 	github.com/DataDog/zstd v1.5.6
 	github.com/StackExchange/wmi v1.2.1 // indirect
-	github.com/StackVista/stackstate-receiver-go-client v0.0.0-20261021065957-0eec368dd97e
+	github.com/StackVista/stackstate-receiver-go-client v0.0.0-20261211125747-9f98dbfc15e0
 	github.com/cihub/seelog v0.0.0-20170130134532-f561c5e57575
 	github.com/gofrs/uuid v4.4.0+incompatible
 	github.com/gogo/protobuf v1.3.2

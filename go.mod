@@ -175,7 +175,7 @@ require (
 	github.com/DataDog/datadog-agent/pkg/util/log v0.62.2
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/shirou/gopsutil/v4 v4.26.11
-	go.opentelemetry.io/obi v0.14.0
+	go.opentelemetry.io/obi v1.0.1
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.47.0
 	go.opentelemetry.io/otel/exporters/stdout/stdoutmetric v1.47.0

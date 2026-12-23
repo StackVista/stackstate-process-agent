@@ -281,7 +281,7 @@ jobs:
           description: Process agent collecting per-process and per-container telemetry for SUSE Observability.
           component: stackstate-k8s-process-agent
           dockerfile: BCI.dockerfile
-          base-name: registry.suse.com/bci/bci-micro:15.7@sha256:c60cf022e275c1a40ed6c48bff091a939b32a9417f971ee1b109aa59bd20ae74
+          base-name: registry.suse.com/bci/bci-micro:15.7@sha256:45c544029313e7685a33e51d21d3142c81c2e413c6df1ed8a5ffda19419f6b71
 
       - name: Build, publish, and sign architecture image
         uses: StackVista/image-pipeline/.github/actions/push-single-arch@692f34a952941ed043fb1145de4933206108c5e1 # v1.0.2

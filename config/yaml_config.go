@@ -9,7 +9,7 @@ import (
 	"github.com/DataDog/datadog-agent/pkg/util/filesystem"
 
 	log "github.com/cihub/seelog"
-	"go.yaml.in/yaml/v2"
+	"go.yaml.in/yaml/v3"
 )
 
 // YamlAgentConfig is a structure used for marshaling the datadog.yaml configuration

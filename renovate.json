@@ -15,6 +15,13 @@
       "enabled": false
     },
     {
+      "matchDepNames": [
+        "github.com/gocsaf/csaf/v3",
+        "go.opentelemetry.io/obi"
+      ],
+      "enabled": false
+    },
+    {
       "matchManagers": [
         "renovate-config",
         "github-actions"

@@ -19,6 +19,9 @@
         "github.com/gocsaf/csaf/v3",
         "go.opentelemetry.io/obi"
       ],
+      "matchJsonata": [
+        "$not(isVulnerabilityAlert = true or $exists(vulnerabilityFixVersion))"
+      ],
       "enabled": false
     },
     {

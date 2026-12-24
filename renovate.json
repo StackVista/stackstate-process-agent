@@ -15,6 +15,17 @@
       "enabled": false
     },
     {
+      "matchDepNames": [
+        "github.com/gocsaf/csaf/v3",
+        "go.opentelemetry.io/obi"
+      ],
+      "matchJsonata": [
+        "$not(isVulnerabilityAlert = true or $exists(vulnerabilityFixVersion))"
+      ],
+      "enabled": false,
+      "description": "Re-enable csaf once the Datadog fork stops importing csaf_distribution (v3.7.1 fails go mod tidy: one module under two paths). Re-enable OBI once the fork no longer imports k8s.io/api autoscaling/v2beta2 (OBI 0.15+ pulls k8s.io/api 0.38, which drops it). See issue 437."
+    },
+    {
       "matchManagers": [
         "renovate-config",
         "github-actions"

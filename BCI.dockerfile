@@ -1,11 +1,11 @@
-FROM registry.suse.com/bci/bci-micro:15.7@sha256:45c544029313e7685a33e51d21d3142c81c2e413c6df1ed8a5ffda19419f6b71 AS final
+FROM registry.suse.com/bci/bci-micro:15.7@sha256:501ae299ae409911bf2da45d42005297d3adae94f919ec7d45f71e89d0e3c5db AS final
 ARG LONG_ARCH="x86_64"
 ARG SHORT_ARCH="amd64"
 ARG EBPF_SUBFOLDER="x86_64"
 RUN : # No-op command to create an explicit layer - this fixes a weird buildkit/buildx bug on macos arm
 
 # Temporary build stage image
-FROM registry.suse.com/bci/bci-base:15.7@sha256:76e1982c8f97d23ca29f870653ddceb57a7ee2eb5c45e28ce7032dc92c0299fb AS chroot-builder
+FROM registry.suse.com/bci/bci-base:15.7@sha256:95a243aa99bb3344871e333068043e8325dd8d6a29b9ea4c87cc80c8ccd05fb2 AS chroot-builder
 # Install system packages using builder image that has zypper
 COPY --from=final / /chroot/
 
